@@ -1,0 +1,72 @@
+{
+  "_Field-CyLLjN3k.js": {
+    "file": "assets/Field-CyLLjN3k.js",
+    "name": "Field",
+    "imports": [
+      "_jsx-runtime-V3W7Nf_1.js",
+      "src/main.tsx"
+    ]
+  },
+  "_jsx-runtime-V3W7Nf_1.js": {
+    "file": "assets/jsx-runtime-V3W7Nf_1.js",
+    "name": "jsx-runtime"
+  },
+  "src/main.tsx": {
+    "file": "assets/main-D-PX84nd.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-V3W7Nf_1.js"
+    ],
+    "dynamicImports": [
+      "src/screens/Weigh.tsx",
+      "src/screens/Weighed.tsx",
+      "src/screens/More.tsx"
+    ],
+    "css": [
+      "assets/main-CQCDHwmP.css"
+    ]
+  },
+  "src/panels.tsx": {
+    "file": "assets/panels-JUBU8MY9.js",
+    "name": "panels",
+    "src": "src/panels.tsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-V3W7Nf_1.js"
+    ]
+  },
+  "src/screens/More.tsx": {
+    "file": "assets/More-DvNoU_xl.js",
+    "name": "More",
+    "src": "src/screens/More.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-V3W7Nf_1.js",
+      "src/main.tsx"
+    ]
+  },
+  "src/screens/Weigh.tsx": {
+    "file": "assets/Weigh-x59j-gUU.js",
+    "name": "Weigh",
+    "src": "src/screens/Weigh.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-V3W7Nf_1.js",
+      "src/main.tsx",
+      "_Field-CyLLjN3k.js"
+    ]
+  },
+  "src/screens/Weighed.tsx": {
+    "file": "assets/Weighed-CI-VxDJd.js",
+    "name": "Weighed",
+    "src": "src/screens/Weighed.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-V3W7Nf_1.js",
+      "src/main.tsx",
+      "_Field-CyLLjN3k.js"
+    ]
+  }
+}

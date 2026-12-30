@@ -1,0 +1,19 @@
+{
+    "name": "logicweft/logicweft-sell-by-weight",
+    "description": "Sell by weight on WooCommerce: customers pay an estimate, staff weigh each line, and the order is corrected to the actual weight with a refund or a balance to pay.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "LogicWeft\\SellByWeight\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}

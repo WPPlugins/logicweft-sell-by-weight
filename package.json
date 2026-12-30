@@ -1,0 +1,21 @@
+{
+  "name": "logicweft-sell-by-weight",
+  "private": true,
+  "version": "1.0.1",
+  "packageManager": "pnpm@10.12.3",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "e2e": "playwright test -c tests/release/playwright.config.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47",
+    "typescript": "^5.5",
+    "vite": "^5.4",
+    "vitest": "^2.1"
+  }
+}

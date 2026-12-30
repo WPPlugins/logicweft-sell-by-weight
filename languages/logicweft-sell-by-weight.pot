@@ -1,0 +1,1022 @@
+# Copyright (C) 2026 LogicWeft
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LogicWeft Sell by Weight – Butcher, Deli & Catch Weight Pricing for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/logicweft-sell-by-weight\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T05:35:43+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: logicweft-sell-by-weight\n"
+
+#. Plugin Name of the plugin
+#: logicweft-sell-by-weight.php
+msgid "LogicWeft Sell by Weight – Butcher, Deli & Catch Weight Pricing for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: logicweft-sell-by-weight.php
+msgid "https://logicweft.com/plugins"
+msgstr ""
+
+#. Description of the plugin
+#: logicweft-sell-by-weight.php
+msgid "Sell meat, fish, cheese and deli goods by weight. Customers pay an estimate, staff weigh each line, and the order is corrected to the actual weight with a refund or a balance to pay."
+msgstr ""
+
+#. Author of the plugin
+#: logicweft-sell-by-weight.php
+msgid "LogicWeft"
+msgstr ""
+
+#. Author URI of the plugin
+#: logicweft-sell-by-weight.php
+msgid "https://logicweft.com"
+msgstr ""
+
+#: src/Admin/Menu.php:32
+#: src/Admin/Menu.php:48
+#: src/Operator/App.php:192
+#: src/Operator/App.php:193
+#: src/Operator/App.php:217
+#: src/Operator/Screens.php:32
+#: src/Operator/Words.php:35
+msgid "Weigh list"
+msgstr ""
+
+#: src/Admin/Menu.php:47
+#: src/Operator/Words.php:98
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:53
+#: src/Admin/SettingsSection.php:42
+#: src/Admin/SettingsSection.php:64
+#: src/Catalog/ProductFields.php:42
+msgid "Sell by weight"
+msgstr ""
+
+#. translators: %s: the weighed order's number
+#: src/Admin/OrderPanel.php:71
+#: src/Settlement/BalanceOrder.php:60
+#, php-format
+msgid "The weight balance of order #%s."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:74
+msgid "Open it"
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Admin/OrderPanel.php:81
+#: src/Admin/OrderPanel.php:184
+#, php-format
+msgid "Refund by hand: %s"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:84
+msgid "The payment method could not refund the weight difference. Pay it back to the customer yourself."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:87
+#: src/Operator/Words.php:82
+msgid "Payment not taken"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:87
+msgid "The order is weighed, but the held payment was not taken. Take it before you hand the order over."
+msgstr ""
+
+#. translators: 1: charged weight, 2: weight range.
+#: src/Admin/OrderPanel.php:96
+#, php-format
+msgid "Charged for %1$s (range %2$s). Not weighed yet."
+msgstr ""
+
+#. translators: 1: charged weight, 2: weighed weight, 3: price at the weighed weight.
+#: src/Admin/OrderPanel.php:98
+#, php-format
+msgid "Charged for %1$s, weighed %2$s: %3$s"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:106
+#: src/Operator/Words.php:100
+msgid "Print weigh slip"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:107
+#: src/Operator/Words.php:101
+msgid "Print a slip per line"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:109
+msgid "Weigh in the weigh list"
+msgstr ""
+
+#. translators: %s: order total.
+#: src/Admin/OrderPanel.php:123
+#, php-format
+msgid "Weighed before payment: the order total is now %s."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Admin/OrderPanel.php:126
+#, php-format
+msgid "Weighed: %s refunded through the payment method."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Admin/OrderPanel.php:129
+#, php-format
+msgid "Weighed: %s to refund by hand."
+msgstr ""
+
+#. translators: 1: amount, 2: balance order number, 3: its status.
+#: src/Admin/OrderPanel.php:132
+#, php-format
+msgid "Weighed: a balance of %1$s on order #%2$s (%3$s)."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Admin/OrderPanel.php:135
+#, php-format
+msgid "Weighed: a balance of %s was waived."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:137
+msgid "Weighed: it weighed what was charged."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:155
+#: src/Admin/OrderPanel.php:159
+msgid "Weigh"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:191
+msgid "To weigh"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:192
+#: src/Operator/Screens.php:42
+#: src/Operator/Words.php:70
+#: src/Operator/Words.php:88
+#: src/Order/Display.php:99
+msgid "Weighed"
+msgstr ""
+
+#. translators: %s: link to the weigh list app.
+#: src/Admin/SettingsSection.php:68
+#, php-format
+msgid "Staff weigh orders in the weigh list app: %s. Give them the Weighing staff role, or use a shop manager account."
+msgstr ""
+
+#: src/Admin/SettingsSection.php:75
+msgid "What customers pay at checkout"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:76
+msgid "Charging the highest weight means a correction is almost always a refund. Charging the typical weight means some orders need a balance payment."
+msgstr ""
+
+#: src/Admin/SettingsSection.php:80
+msgid "The highest weight (recommended)"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:81
+msgid "The typical weight"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: src/Admin/SettingsSection.php:88
+#, php-format
+msgid "Always waive balances up to (%s)"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:89
+msgid "When a paid order weighs more than was charged by up to this amount, no balance is asked for. 0 waives none."
+msgstr ""
+
+#: src/Admin/SettingsSection.php:97
+msgid "Also show the price"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:101
+msgid "Only per kg"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:102
+msgid "Per 100 g as well"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:103
+msgid "Per lb as well"
+msgstr ""
+
+#: src/Admin/SettingsSection.php:109
+msgid "Weigh list address"
+msgstr ""
+
+#. translators: %s: example address.
+#: src/Admin/SettingsSection.php:111
+#, php-format
+msgid "The app opens at %s. Lowercase letters, numbers and hyphens."
+msgstr ""
+
+#: src/Admin/TradeScale.php:23
+msgid "LogicWeft Sell by Weight records the weight shown by your shop’s own scale. It is not a weighing instrument and does not make a scale legal for trade. Use a scale approved for trade in your country, and ask your local weights and measures office whether software connected to it must be certified."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:45
+msgid "No: a fixed price"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:46
+msgid "By the piece, priced by weight"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:47
+msgid "Loose, in weight steps"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:50
+msgid "When sold by weight, the regular and sale price are the price per kg (or per lb), and the customer pays an estimate that is corrected when you weigh the order."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:53
+msgid "kg"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:55
+msgid "lb"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:60
+msgid "Price per"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:66
+msgid "Lowest weight"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:66
+msgid "The least one piece (or one step) can weigh, e.g. 1.4."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:67
+msgid "Typical weight or step"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:67
+msgid "A piece's typical weight, e.g. 1.6; for loose goods, the step the customer picks, e.g. 0.25."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:68
+msgid "Highest weight"
+msgstr ""
+
+#: src/Catalog/ProductFields.php:68
+msgid "The most one piece (or one step) can weigh, e.g. 1.8. By default the customer pays for this weight and you refund the difference."
+msgstr ""
+
+#: src/Catalog/ProductFields.php:110
+msgid "Sell by weight was not saved: the weights must be numbers, with the lowest no more than the typical and the typical no more than the highest."
+msgstr ""
+
+#. translators: 1: price HTML, 2: unit, e.g. kg
+#: src/Catalog/ProductPage.php:60
+#, php-format
+msgid "%1$s/%2$s"
+msgstr ""
+
+#. translators: %s: a weight, e.g. 750 g
+#: src/Checkout/StoreApi.php:85
+#, php-format
+msgid "up to %s"
+msgstr ""
+
+#: src/Checkout/StoreApi.php:102
+msgid "Whether the item is sold by weight."
+msgstr ""
+
+#: src/Checkout/StoreApi.php:103
+msgid "The weight unit, kg or lb."
+msgstr ""
+
+#: src/Checkout/StoreApi.php:104
+msgid "The weight the line is charged for, in the unit."
+msgstr ""
+
+#: src/Checkout/StoreApi.php:105
+msgid "The weight as shown beside the item name."
+msgstr ""
+
+#: src/Correction/Corrector.php:202
+#: src/Correction/HeldCapture.php:46
+msgid "Weighed."
+msgstr ""
+
+#. translators: 1: product name, 2: weight charged at checkout, 3: weighed weight
+#: src/Correction/Corrector.php:280
+#, php-format
+msgid "%1$s: charged for %2$s, weighed %3$s"
+msgstr ""
+
+#. translators: 1: order total before, 2: order total after
+#: src/Correction/Corrector.php:289
+#, php-format
+msgid "Order total corrected before payment: %1$s → %2$s."
+msgstr ""
+
+#. translators: 1: amount charged, 2: the difference
+#: src/Correction/Corrector.php:292
+#, php-format
+msgid "Charged %1$s; weight difference %2$s."
+msgstr ""
+
+#: src/Correction/HeldCapture.php:46
+msgid "Weighed: taking the held payment at the corrected total."
+msgstr ""
+
+#: src/Correction/HeldCapture.php:98
+msgid "Weighed, but the held payment was not taken. Take the payment from the order actions before you hand the order over."
+msgstr ""
+
+#. translators: 1: typical weight, 2: weight range, e.g. "1.4–1.8 kg"
+#: src/Display/Labels.php:45
+#, php-format
+msgid "About %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: number of pieces, 2: typical weight of one piece, 3: weight range of all pieces
+#: src/Display/Labels.php:47
+#, php-format
+msgid "%1$d pieces of about %2$s (%3$s in all)"
+msgstr ""
+
+#. translators: 1: total weight ordered, 2: weight range
+#: src/Display/Labels.php:51
+#, php-format
+msgid "%1$s (we pack %2$s)"
+msgstr ""
+
+#. translators: 1: estimated price, 2: lowest price, 3: highest price
+#: src/Display/Labels.php:60
+#, php-format
+msgid "About %1$s (%2$s–%3$s)"
+msgstr ""
+
+#. translators: 1: highest price, 2: lowest price
+#: src/Display/Labels.php:62
+#, php-format
+msgid "Up to %1$s (%2$s–%1$s)"
+msgstr ""
+
+#: src/Display/Labels.php:65
+#: src/Order/Display.php:95
+#: templates/print/slips.php:50
+#: templates/print/slips.php:60
+msgid "Price"
+msgstr ""
+
+#: src/Display/Labels.php:69
+msgid "Weight"
+msgstr ""
+
+#: src/Display/Labels.php:73
+msgid "Estimated price"
+msgstr ""
+
+#: src/Display/Labels.php:77
+#: src/Order/Display.php:103
+msgid "Final price"
+msgstr ""
+
+#: src/Display/Labels.php:100
+msgid "The price per unit times the weight we pack. We refund or ask you for any difference."
+msgstr ""
+
+#: src/Display/Labels.php:101
+msgid "The price per unit times the weight we pack. We refund any difference."
+msgstr ""
+
+#: src/Emails/BalanceEmail.php:26
+msgid "Weight balance to pay"
+msgstr ""
+
+#: src/Emails/BalanceEmail.php:27
+msgid "Sent to the customer when a weighed order weighs more than was paid, with a link to pay the balance."
+msgstr ""
+
+#: src/Emails/BalanceEmail.php:35
+msgid "A balance to pay for your order"
+msgstr ""
+
+#: src/Emails/BalanceEmail.php:42
+msgid "A balance to pay"
+msgstr ""
+
+#. translators: 1: the main order's number, 2: the balance
+#: src/Emails/BalanceEmail.php:56
+#, php-format
+msgid "Your order #%1$s weighs a little more than you paid for at checkout. The balance is %2$s."
+msgstr ""
+
+#: src/Emails/BalanceEmail.php:70
+msgid "Pay the balance"
+msgstr ""
+
+#: src/Emails/ReceivedEmail.php:26
+msgid "Order awaiting weighing"
+msgstr ""
+
+#: src/Emails/ReceivedEmail.php:27
+msgid "Sent to the customer when an order with lines sold by weight is paid or placed, before it is weighed."
+msgstr ""
+
+#: src/Emails/ReceivedEmail.php:38
+msgid "We have your order #{order_number} and will weigh it"
+msgstr ""
+
+#: src/Emails/ReceivedEmail.php:45
+msgid "Thank you for your order"
+msgstr ""
+
+#. translators: %s: order number
+#: src/Emails/ReceivedEmail.php:70
+#, php-format
+msgid "We have received your order #%s."
+msgstr ""
+
+#: src/Emails/ReceivedEmail.php:71
+msgid "Some items are sold by weight, so their prices below are estimates. We will weigh them when we pack your order, and you pay only for the weight we pack. We will email you the final total, with any refund or anything left to pay."
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:29
+msgid "Order weighed"
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:30
+msgid "Sent to the customer when their order is weighed, with the final price and any refund or balance."
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:38
+msgid "Your order #{order_number} has been weighed"
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:45
+msgid "Your order has been weighed"
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:58
+msgid "We have weighed your order. The weights and final prices are below."
+msgstr ""
+
+#. translators: %s: the order total
+#: src/Emails/WeighedEmail.php:62
+#, php-format
+msgid "Your order total is now %s. You pay only this amount."
+msgstr ""
+
+#. translators: %s: the refund
+#: src/Emails/WeighedEmail.php:66
+#, php-format
+msgid "Your order weighs less than you paid for, so we have refunded %s to your original payment method. Your bank may take a few days to show it."
+msgstr ""
+
+#. translators: %s: the refund
+#: src/Emails/WeighedEmail.php:70
+#, php-format
+msgid "Your order weighs less than you paid for. We will refund you %s."
+msgstr ""
+
+#. translators: %s: the balance
+#: src/Emails/WeighedEmail.php:75
+#, php-format
+msgid "Your order weighs a little more than you paid for. The balance is %s; we have sent you a separate email with a link to pay it."
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:78
+msgid "Your order weighs a little more than you paid for. There is nothing more to pay."
+msgstr ""
+
+#: src/Emails/WeighedEmail.php:81
+msgid "Your order weighs what you paid for. There is nothing more to pay."
+msgstr ""
+
+#: src/Install/Installer.php:48
+msgid "LogicWeft Sell by Weight was deactivated before this order was weighed."
+msgstr ""
+
+#: src/Install/Roles.php:45
+msgid "Weighing staff"
+msgstr ""
+
+#: src/Operator/App.php:218
+msgid "Turn on JavaScript to use the weigh list."
+msgstr ""
+
+#: src/Operator/App.php:219
+msgid "The weigh list app is not built. Run pnpm build."
+msgstr ""
+
+#: src/Operator/App.php:220
+msgid "No access to the weigh list"
+msgstr ""
+
+#: src/Operator/App.php:221
+msgid "Your account cannot weigh orders. Ask the shop owner to give you the Weighing staff role."
+msgstr ""
+
+#: src/Operator/App.php:222
+msgid "Log in as someone else"
+msgstr ""
+
+#: src/Operator/Screens.php:52
+#: src/Operator/Words.php:93
+msgid "More"
+msgstr ""
+
+#: src/Operator/Words.php:25
+msgid "Screens"
+msgstr ""
+
+#: src/Operator/Words.php:26
+msgid "You cannot open this screen"
+msgstr ""
+
+#: src/Operator/Words.php:27
+msgid "Your role does not include it. Pick a screen below or ask the shop owner."
+msgstr ""
+
+#: src/Operator/Words.php:28
+msgid "Loading…"
+msgstr ""
+
+#: src/Operator/Words.php:29
+msgid "This could not be loaded"
+msgstr ""
+
+#: src/Operator/Words.php:30
+msgid "Try again"
+msgstr ""
+
+#: src/Operator/Words.php:31
+msgid "Offline"
+msgstr ""
+
+#: src/Operator/Words.php:32
+msgid "You are offline. Weighing needs a connection, because it corrects or refunds payments."
+msgstr ""
+
+#: src/Operator/Words.php:33
+msgid "Back"
+msgstr ""
+
+#: src/Operator/Words.php:34
+msgid "Refresh"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Operator/Words.php:37
+#, php-format
+msgid "Orders to weigh: %d"
+msgstr ""
+
+#: src/Operator/Words.php:38
+msgid "Nothing to weigh"
+msgstr ""
+
+#: src/Operator/Words.php:39
+msgid "Orders with items sold by weight show here once they are placed."
+msgstr ""
+
+#: src/Operator/Words.php:40
+msgid "Today"
+msgstr ""
+
+#. translators: %d: number of lines.
+#: src/Operator/Words.php:42
+#, php-format
+msgid "Lines to weigh: %d"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Operator/Words.php:44
+#: templates/print/slips.php:32
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: src/Operator/Words.php:45
+msgid "Weigh these lines"
+msgstr ""
+
+#. translators: %s: unit, e.g. "kg".
+#: src/Operator/Words.php:47
+#, php-format
+msgid "Weight in %s"
+msgstr ""
+
+#. translators: %s: weight range, e.g. "1.4–1.8 kg".
+#: src/Operator/Words.php:49
+#, php-format
+msgid "Range %s"
+msgstr ""
+
+#. translators: %s: price, e.g. "£17.10".
+#: src/Operator/Words.php:51
+#, php-format
+msgid "Charged %s"
+msgstr ""
+
+#. translators: %s: price, e.g. "£15.39".
+#: src/Operator/Words.php:53
+#, php-format
+msgid "Price for this weight: %s"
+msgstr ""
+
+#. translators: %s: weight range, e.g. "1.4–1.8 kg".
+#: src/Operator/Words.php:55
+#, php-format
+msgid "Outside %s. Check the scale."
+msgstr ""
+
+#: src/Operator/Words.php:56
+msgid "Check these weights"
+msgstr ""
+
+#: src/Operator/Words.php:57
+msgid "A weight is outside the range the customer was told. Weigh it again, or confirm that the reading is right."
+msgstr ""
+
+#: src/Operator/Words.php:58
+msgid "The readings are right, save them"
+msgstr ""
+
+#: src/Operator/Words.php:59
+msgid "Save weights"
+msgstr ""
+
+#: src/Operator/Words.php:60
+msgid "Saving…"
+msgstr ""
+
+#: src/Operator/Words.php:61
+msgid "Type a weight, for example 1.62."
+msgstr ""
+
+#: src/Operator/Words.php:62
+msgid "Also in this order"
+msgstr ""
+
+#: src/Operator/Words.php:63
+msgid "Customer note"
+msgstr ""
+
+#: src/Operator/Words.php:64
+msgid "Waive any balance"
+msgstr ""
+
+#: src/Operator/Words.php:65
+msgid "If the order weighs more than was charged, do not send the customer a pay link."
+msgstr ""
+
+#: src/Operator/Words.php:66
+msgid "Paid. A lighter order is refunded; a heavier one gets a pay link for the balance."
+msgstr ""
+
+#: src/Operator/Words.php:67
+msgid "The card is held. Saving the weights takes the payment at the corrected total."
+msgstr ""
+
+#: src/Operator/Words.php:68
+msgid "The card is held. Saving the weights takes the full payment, then refunds a lighter order or sends a pay link for the balance."
+msgstr ""
+
+#: src/Operator/Words.php:69
+msgid "Not paid yet. Saving the weights corrects the order total before payment."
+msgstr ""
+
+#. translators: %s: new order total.
+#: src/Operator/Words.php:72
+#, php-format
+msgid "The order total is now %s."
+msgstr ""
+
+#: src/Operator/Words.php:73
+msgid "It weighed what was charged. Nothing to refund or collect."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Operator/Words.php:75
+#, php-format
+msgid "Refunded to the customer: %s."
+msgstr ""
+
+#. translators: %s: the amount, e.g. £1.71
+#: src/Operator/Words.php:77
+#: src/Settlement/Refund.php:77
+#, php-format
+msgid "Refund by hand: %s. The payment method cannot refund it, so pay it back to the customer yourself."
+msgstr ""
+
+#. translators: 1: balance order number, 2: amount.
+#: src/Operator/Words.php:79
+#, php-format
+msgid "Balance order #%1$s for %2$s, with a pay link emailed to the customer."
+msgstr ""
+
+#. translators: %s: amount.
+#: src/Operator/Words.php:81
+#, php-format
+msgid "Balance of %s waived."
+msgstr ""
+
+#: src/Operator/Words.php:83
+msgid "The held payment was not taken. Take it from the order screen before you hand the order over."
+msgstr ""
+
+#: src/Operator/Words.php:84
+msgid "Someone else weighed this order"
+msgstr ""
+
+#: src/Operator/Words.php:85
+msgid "The saved weights are shown."
+msgstr ""
+
+#: src/Operator/Words.php:86
+msgid "The weights were not saved"
+msgstr ""
+
+#: src/Operator/Words.php:87
+msgid "Next order"
+msgstr ""
+
+#: src/Operator/Words.php:89
+msgid "Date"
+msgstr ""
+
+#: src/Operator/Words.php:90
+msgid "Nothing weighed on this day"
+msgstr ""
+
+#. translators: %s: time, e.g. "14:51".
+#: src/Operator/Words.php:92
+#, php-format
+msgid "Weighed at %s"
+msgstr ""
+
+#. translators: 1: user name, 2: role.
+#: src/Operator/Words.php:95
+#, php-format
+msgid "Signed in as %1$s (%2$s)"
+msgstr ""
+
+#: src/Operator/Words.php:96
+msgid "Sign out"
+msgstr ""
+
+#: src/Operator/Words.php:97
+msgid "Orders in WooCommerce"
+msgstr ""
+
+#: src/Operator/Words.php:102
+msgid "The slip prints once the order is weighed."
+msgstr ""
+
+#: src/Order/Display.php:144
+msgid "Prices of items sold by weight are estimates. We weigh them when we pack your order, and you pay only for the weight we pack."
+msgstr ""
+
+#: src/Printing/PrintPage.php:59
+msgid "You do not have permission to print this."
+msgstr ""
+
+#: src/Printing/PrintPage.php:65
+msgid "That order was not found."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Printing/PrintPage.php:75
+#, php-format
+msgid "Weigh slip, order #%s"
+msgstr ""
+
+#: src/Privacy/Privacy.php:53
+msgid "Sell by weight: weighed orders"
+msgstr ""
+
+#: src/Privacy/Privacy.php:57
+msgid "Sell by weight: orders weighed by this user"
+msgstr ""
+
+#: src/Privacy/Privacy.php:73
+msgid "Sell by weight: who weighed orders"
+msgstr ""
+
+#: src/Privacy/Privacy.php:104
+msgid "Weighed orders"
+msgstr ""
+
+#: src/Privacy/Privacy.php:140
+msgid "Orders weighed"
+msgstr ""
+
+#: src/Privacy/Privacy.php:144
+#: src/Privacy/Privacy.php:223
+msgid "Order"
+msgstr ""
+
+#: src/Privacy/Privacy.php:148
+#: src/Privacy/Privacy.php:242
+msgid "Weighed at"
+msgstr ""
+
+#: src/Privacy/Privacy.php:209
+msgid "LogicWeft Sell by Weight"
+msgstr ""
+
+#: src/Privacy/Privacy.php:210
+msgid "For items sold by weight, we keep the weight you were charged for at checkout and the weight we packed with your order, so we can work out the final price and refund or ask for any difference. We also note which member of staff weighed your order and when. This is kept with your order for as long as we keep the order."
+msgstr ""
+
+#. translators: %s: weight.
+#: src/Privacy/Privacy.php:234
+#, php-format
+msgid "Charged for %s, not weighed yet"
+msgstr ""
+
+#. translators: 1: charged weight, 2: weighed weight.
+#: src/Privacy/Privacy.php:236
+#, php-format
+msgid "Charged for %1$s, weighed %2$s"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: running PHP version.
+#: src/Requirements.php:34
+#, php-format
+msgid "LogicWeft Sell by Weight needs PHP %1$s or later; this site runs %2$s."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: running WordPress version.
+#: src/Requirements.php:38
+#, php-format
+msgid "LogicWeft Sell by Weight needs WordPress %1$s or later; this site runs %2$s."
+msgstr ""
+
+#: src/Requirements.php:41
+msgid "LogicWeft Sell by Weight needs WooCommerce. Install and activate WooCommerce."
+msgstr ""
+
+#. translators: 1: required WooCommerce version, 2: running WooCommerce version.
+#: src/Requirements.php:44
+#, php-format
+msgid "LogicWeft Sell by Weight needs WooCommerce %1$s or later; this site runs %2$s."
+msgstr ""
+
+#: src/Rest/Permissions.php:31
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: src/Rest/WeighController.php:138
+msgid "Pick a valid date."
+msgstr ""
+
+#: src/Rest/WeighController.php:173
+msgid "Your role cannot waive a balance."
+msgstr ""
+
+#: src/Rest/WeighController.php:205
+#: src/Rest/WeighController.php:236
+msgid "That order was not found, or it has nothing to weigh."
+msgstr ""
+
+#: src/Rest/WeighController.php:220
+msgid "Someone else is weighing this order right now. Try again in a moment."
+msgstr ""
+
+#: src/Rest/WeighController.php:224
+msgid "This order has already been weighed."
+msgstr ""
+
+#: src/Rest/WeighController.php:226
+msgid "Type a weight for every line."
+msgstr ""
+
+#: src/Rest/WeighController.php:228
+msgid "Type the weight as a number, for example 1.62."
+msgstr ""
+
+#: src/Rest/WeighController.php:230
+msgid "A weight is outside the range the customer was told. Check the scale and confirm."
+msgstr ""
+
+#: src/Rest/WeighController.php:232
+msgid "This order cannot be weighed in its current status."
+msgstr ""
+
+#: src/Rest/WeighController.php:234
+msgid "The held payment could not be taken, so nothing was changed. See the order notes, then try again."
+msgstr ""
+
+#: src/Rest/WeighController.php:238
+msgid "The weights were not saved."
+msgstr ""
+
+#. translators: 1: the amount, 2: the balance order's number
+#: src/Settlement/Balance.php:56
+#, php-format
+msgid "The order weighs %1$s more than was charged. Balance order #%2$s was sent to the customer to pay."
+msgstr ""
+
+#. translators: %s: the weighed order's number
+#: src/Settlement/BalanceOrder.php:46
+#, php-format
+msgid "Weight balance for order #%s"
+msgstr ""
+
+#: src/Settlement/Refund.php:63
+msgid "Weighed: the order weighs less than was charged."
+msgstr ""
+
+#. translators: %s: the payment method's message
+#: src/Settlement/Refund.php:69
+#, php-format
+msgid "The payment method could not refund the weight difference (%s)."
+msgstr ""
+
+#. translators: %s: the amount, e.g. £0.40
+#: src/Settlement/Waive.php:52
+#, php-format
+msgid "The order weighs %s more than was charged. The balance was waived."
+msgstr ""
+
+#: src/Status/AwaitingWeighing.php:56
+msgctxt "Order status"
+msgid "Awaiting weighing"
+msgstr ""
+
+#. translators: %s: number of orders
+#: src/Status/AwaitingWeighing.php:74
+#, php-format
+msgid "Awaiting weighing <span class=\"count\">(%s)</span>"
+msgid_plural "Awaiting weighing <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Weighing/Cards.php:233
+msgid "Card held"
+msgstr ""
+
+#: src/Weighing/Cards.php:236
+msgid "Cash on delivery"
+msgstr ""
+
+#: src/Weighing/Cards.php:239
+msgid "Paid"
+msgstr ""
+
+#: src/Weighing/Cards.php:241
+msgid "Not paid yet"
+msgstr ""
+
+#: src/Weighing/Panels.php:52
+msgid "Weigh slip"
+msgstr ""
+
+#: src/Weighing/Panels.php:86
+msgid "What the customer was told"
+msgstr ""
+
+#: templates/print/slips.php:22
+msgid "Print"
+msgstr ""
+
+#: templates/print/slips.php:24
+msgid "Nothing is weighed on this order yet. Weigh it first, then print its slip."
+msgstr ""
+
+#. translators: %s: date and time.
+#: templates/print/slips.php:38
+#, php-format
+msgid "Packed %s"
+msgstr ""
+
+#: templates/print/slips.php:46
+#: templates/print/slips.php:58
+msgid "Net weight"
+msgstr ""
+
+#: templates/print/slips.php:48
+#: templates/print/slips.php:59
+msgid "Price per unit"
+msgstr ""
+
+#: templates/print/slips.php:57
+msgid "Item"
+msgstr ""
